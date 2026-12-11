@@ -53,7 +53,8 @@ def collect(source, selector="", *, limit=15, keywords=(), fetch=get_json):
         posts=[x["post"] for x in rows] if field=="feed" else rows
         result=[]
         for x in posts:
-            uri=x["uri"]; match=re.fullmatch(r"at://(did:[a-z0-9:._%-]+)/app\.bsky\.feed\.post/([a-zA-Z0-9._~-]+)",uri)
+            uri=x["uri"]
+            match=re.fullmatch(r"at://(did:[a-z0-9:._%-]+)/app\.bsky\.feed\.post/([a-zA-Z0-9._~-]+)",uri)
             if not match: raise ValueError("unexpected post URI")
             if not x["record"].get("text","").strip(): continue
             result.append(observation("bluesky",uri,"https://bsky.app/profile/"+match[1]+"/post/"+match[2],
