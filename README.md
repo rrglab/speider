@@ -17,3 +17,6 @@ python examples/demo.py
 Python 3.11+. The demo is offline. To collect a real public feed, instantiate `RSSNewsAdapter({"feed_url": "https://example.com/feed", "keywords": ["energy"], "relevance_threshold": 0.3})` with your actual feed URL and call `collect()`. `HTTPJsonAdapter` accepts a JSON endpoint and field mapping; `TEDTenderAdapter` handles public procurement feeds. An empty result may indicate a source or parsing failure, not absence of events. Missing source publication timestamps may fall back to collection time. No private integrations or forwarding service are included. Only use endpoints you are authorized to access.
 
 **AI agent?** Read [AGENTS.md](AGENTS.md). MIT license.
+
+## Licensing transition (14 December 2026)
+The existing MIT grant remains in force for previously licensed material. New, separately identified REHT-owned additions default to [RSAL 1.0](LICENSE-RSAL.txt), which permits free internal commercial use by up to two human users and requires a commercial license from the third. AI agents do not count. No contributor rights are claimed or changed. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
