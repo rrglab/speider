@@ -13,9 +13,9 @@ def test_cross_domain_signal_is_scored_without_being_qualified():
     finding = analyse_signal(signal)
 
     assert finding is not None
-    assert "semiconductors" in finding.domains
+    assert set(finding.domains) == {"geopolitics", "semiconductors", "ai-sovereignty"}
     assert finding.evidence_status == "observed"
-    assert finding.score >= 4
+    assert finding.score == 26.67
 
 
 def test_unmatched_signal_is_not_promoted_to_finding():

@@ -26,7 +26,7 @@ from speider.sovereignty import analyse_signals
 findings = analyse_signals(records)
 ```
 
-The output preserves the boundary between collected observation and qualified evidence. Each finding is explicitly `observed` and includes domains, exposure, severity, urgency, reversibility, dependency, breakpoint and a proposed action. The analysis is deterministic and does not claim that the source statement is true.
+The output preserves the boundary between collected observation and qualified evidence. Each finding is explicitly `observed` and retains the source URL, collection and signal timestamps, adapter version and content hash when supplied. Domains, exposure, severity, urgency, reversibility and the resulting score are heuristic indicators, not measured exposure or a verified risk assessment. Keyword and simple clause-local negation matching are conservative lexical rules; they do not establish the truth or full meaning of the source statement. Independent qualification remains outside Speider.
 
 **AI agent?** Read [AGENTS.md](AGENTS.md). MIT license.
 
