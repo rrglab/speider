@@ -16,6 +16,18 @@ python examples/demo.py
 
 Python 3.11+. The demo is offline. To collect a real public feed, instantiate `RSSNewsAdapter({"feed_url": "https://example.com/feed", "keywords": ["energy"], "relevance_threshold": 0.3})` with your actual feed URL and call `collect()`. `HTTPJsonAdapter` accepts a JSON endpoint and field mapping; `TEDTenderAdapter` handles public procurement feeds. An empty result may indicate a source or parsing failure, not absence of events. Missing source publication timestamps may fall back to collection time. No private integrations or forwarding service are included. Only use endpoints you are authorized to access.
 
+## Sovereignty intelligence
+
+`speider.sovereignty` consumes normalized `SignalRecord` observations and produces rule-based strategic dependency findings across geopolitics, critical materials, semiconductors, energy, trade and AI infrastructure:
+
+```python
+from speider.sovereignty import analyse_signals
+
+findings = analyse_signals(records)
+```
+
+The output preserves the boundary between collected observation and qualified evidence. Each finding is explicitly `observed` and includes domains, exposure, severity, urgency, reversibility, dependency, breakpoint and a proposed action. The analysis is deterministic and does not claim that the source statement is true.
+
 **AI agent?** Read [AGENTS.md](AGENTS.md). MIT license.
 
 ## Licensing transition (14 December 2026)
